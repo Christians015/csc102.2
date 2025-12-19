@@ -1,0 +1,54 @@
+/* styling for page body */
+body {
+    /* blue background color */
+    background: skyblue;
+    /* space around page content */
+    padding: 20px;
+}
+/* styling for heading */
+h1 {
+    /* white text color */
+    color: white;
+    /* space below heading */
+    margin-bottom: 30px;
+}
+/* styling for buttons */
+button {
+    /* green text */
+    color: rgb(9, 234, 9);
+    /* black background */
+    background-color: black;
+    /* space inside button */
+    padding: 10px 15px;
+    /* space around button */
+    margin: 10px 5px;
+    /* change cursor to pointer on hover */
+    cursor: pointer;
+    /* text size */
+    font-size: 14px;
+}
+/* styling for div containers */
+div {
+    /* space below each div */
+    margin-bottom: 30px;
+}
+/* styling for the moving image */
+#movingImage {
+	/* allows absolute positioning on page */
+	position: absolute;
+	/* image width */
+	width: 100px;
+	/* image height */
+	height: 100px;
+}
+/* styling for audio player */
+audio {
+    /* stays in place when scrolling */
+    position: fixed;
+    /* position from bottom */
+    bottom: 20px;
+    /* position from left */
+    left: 50%;
+    /* center the audio player horizontally */
+    transform: translateX(-50%);
+}

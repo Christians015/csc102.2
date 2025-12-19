@@ -1,0 +1,47 @@
+<!-- Christian Sprague -->
+
+<!-- HTML document start -->
+<html lang="en"> 
+<!-- document head section -->
+<head> 
+  <!-- character encoding and viewport settings -->
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <!-- link to external CSS stylesheet -->
+  <link rel="stylesheet" href="main.css"> 
+  <!-- page title -->
+  <title>CSC102 Project</title> 
+</head> 
+<!-- document body section -->
+<body> 
+  <!-- main page heading -->
+  <h1>Welcome to the CSC102 Project</h1> 
+
+  <!-- container for control buttons -->
+  <div>
+    <!-- button to play audio -->
+    <button type="button" id="sound" onclick="play()">Play</button>
+    <!-- button to pause audio -->
+    <button type="button" id="stop" onclick="pause()">Pause</button>
+    <!-- button to start image movement -->
+    <button type="button" id="start" onclick="start()">Start</button>
+    <!-- button to stop image movement -->
+    <button type="button" id="done" onclick="done()">Stop</button>
+  </div>
+
+  <!-- container for moving image -->
+  <div>
+    <!-- image that will move around the screen -->
+    <img src="assets/owlfly.jpg" alt="A majestic owl soaring gracefully through a clear blue sky, its wings fully extended, embodying freedom and elegance" id="movingImage" class="owlimage">
+  </div>
+
+  <!-- audio player with controls -->
+  <audio id="audioPlayer" controls>
+    <!-- audio source file -->
+    <source src="assets/owl.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- link to external JavaScript file -->
+  <script src="code.js"></script>
+</body> 
+</html> 
